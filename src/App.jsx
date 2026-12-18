@@ -1,32 +1,52 @@
-import { Component} from 'react';
-import './App.css'
+import { Component } from "react";
+import { FaPlus, FaEdit, FaWindowClose } from "react-icons/fa";
+
+
+import "./App.css";
 
 export default class App extends Component {
-  constructor(props) {
-    super(props);
+  state = {
+    newTask: "",
+    taskList: [
+      'tomar cachaça',
+      'beber pinga'
+    ]
+  };
 
-    this.state = {
-      novaTarefa: '',
-    }
-
-    this.mudarTarefa = this.mudarTarefa.bind(this);
-  }
-
-  mudarTarefa(e) {
-    this.setState({novaTarefa: e.target.value});
-  }
+  handleChange = (e) => {
+    this.setState({ newTask: e.target.value });
+  };
 
   render() {
-    const { novaTarefa} = this.state;
-    
+    const { newTask, taskList } = this.state;
     return (
-      <div className="main"> 
-        <h1> {novaTarefa} </h1>
-        <form>
-          <input onChange={this.mudarTarefa} type="text" />
-          <button type="submit">Adicionar</button>
+      <div className="main">
+        <h1>To-Do List</h1>
+        <form className="form">
+          <h1> {newTask} </h1>
+          <input onChange={this.handleChange} 
+          type="text" 
+          value={newTask} />
+          
+          <button type="submit">
+            <FaPlus />
+          </button>
         </form>
+
+        <ul className="task-list">
+          {taskList.map((task, index) => {
+            return (
+              <>
+              <li key={index}>{task}</li>
+              <div> 
+                <FaEdit />
+                <FaWindowClose />
+              </div>
+              </>
+            );
+          })}
+        </ul>
       </div>
-    )
+    );
   }
 }
