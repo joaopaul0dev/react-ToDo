@@ -78,5 +78,3 @@ O aplicativo também converte o formato antigo de tarefas, que era composto apen
 - IDs únicos para representar cada tarefa e evitar problemas com índices.
 - Filtros derivados do estado, sem duplicar dados.
 - Uso de `aria-label` e `aria-pressed` para melhorar a acessibilidade.
-
-Para uma explicação detalhada voltada à apresentação ou entrevista, consulte [a documentação do projeto](./docs/README.md).
