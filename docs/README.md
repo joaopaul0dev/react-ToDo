@@ -137,25 +137,3 @@ npm run lint
 npm run build
 npm run preview
 ```
-
-## Possíveis evoluções
-
-Melhorias naturais para uma próxima versão seriam:
-
-- Categorias ou tags.
-- Datas de vencimento.
-- Ordenação por prioridade.
-- Busca por texto.
-- Integração com uma API.
-- Persistência em banco de dados.
-- Testes automatizados de componentes e regras.
-- Drag and drop para reordenar tarefas.
-- Temas claro e escuro.
-
-## Roteiro curto para entrevista
-
-O projeto pode ser apresentado em três partes:
-
-1. **React e componentização:** o componente principal organiza entrada, estado, filtros e operações sobre tarefas.
-2. **Estado e persistência:** Hooks controlam o fluxo da interface e `localStorage` mantém os dados entre sessões.
-3. **Qualidade da experiência:** validações, estados vazios, responsividade e atributos de acessibilidade tornam o uso mais previsível.
